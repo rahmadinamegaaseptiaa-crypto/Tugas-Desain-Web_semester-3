@@ -5,7 +5,18 @@
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+        <script src="https://cdn.jsdelivr.net/npm/darkmode-js@1.5.7/lib/darkmode-js.min.js"></script>
+        <script>
+        function addDarkmodeWidget() {
+            new Darkmode().showWidget();
+        }
+        window.addEventListener('load', addDarkmodeWidget);
+        </script>
     </head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <style>
         body {
             margin: 0 auto; 
@@ -32,7 +43,6 @@
                 font size: 10pt;
             }
         }
-
         .kepala {
             background-color: #e9c1e0;
             text-align: center;
@@ -133,7 +143,7 @@
             </ul>
         </div>
 
-        <div class="samping">
+        <div data-aos="fade-up-right"class="samping">
             <h3>Tentang Mega</h3>
             <img src="Mega.jpg" class="profil">
             <p>Mega adalah seorang mahasiswa yang sedang menempuh pendidikan di bidang informasi dan komunikasi.</p>
@@ -174,5 +184,8 @@
         <div class="kaki">
             <h3>Terima Kasih Telah Mengunjungi Profil Saya</h3>
         </div>
+        <script>
+            AOS.init();
+        </script>
     </body>
 </html>
